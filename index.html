@@ -3,30 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dyamidrive - Ihr zuverlässiger Partner</title>
+    <title>Fahrer gesucht in Essen – Dyamidrive</title>
     <link rel="stylesheet" href="main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- NAVBAR -->
     <header>
         <nav class="navbar">
             <div class="nav-container">
                 <div class="nav-logo">
-                    <a href="index.html" class="logo-link">
-                        <h1>Dyamidrive</h1>
-                    </a>
+                    <a href="index.html" class="logo-link">Dyamidrive</a>
                 </div>
                 <ul class="nav-menu">
                     <li class="nav-item">
-                        <a href="#services" class="nav-link">Dienstleistungen</a>
+                        <a href="impressum.html" class="nav-link">Impressum</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#about" class="nav-link">Über uns</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#contact" class="nav-link">Kontakt</a>
+                        <a href="datenschutz.html" class="nav-link">Datenschutz</a>
                     </li>
                 </ul>
                 <div class="hamburger">
@@ -39,127 +35,380 @@
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
+        <!-- HERO SECTION -->
+        <section class="hero">
             <div class="hero-container">
-                <div class="hero-content">
-                    <h1 class="hero-title">Ihr zuverlässiger Fahrdienst</h1>
-                    <p class="hero-subtitle">Schnell, sicher und komfortabel - wir bringen Sie überall hin</p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Jetzt buchen</a>
-                        <a href="#services" class="btn btn-secondary">Mehr erfahren</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="taxi-icon">DYAMI</div>
+                <h1 class="hero-title">Fahrer gesucht in Essen</h1>
+                <p class="hero-subtitle">Arbeite bei einem lizenzierten Fahrdienst. Flexible Zeiten. Gute Konditionen. Schnelle Auszahlung.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/4917622957732" class="btn btn-primary">Jetzt über WhatsApp bewerben</a>
+                    <a href="tel:+4917622957732" class="btn btn-secondary">Anrufen</a>
                 </div>
             </div>
         </section>
 
-        <!-- Services Section -->
-        <section id="services" class="services">
+        <div class="section-divider"></div>
+
+        <!-- SERVICES SECTION -->
+        <section class="services">
             <div class="container">
-                <h2 class="section-title">Unsere Dienstleistungen</h2>
+                <h2 class="section-title">Unsere Services</h2>
                 <div class="services-grid">
                     <div class="service-card">
-                        <div class="service-icon">UBER</div>
-                        <h3>Uber Partner</h3>
-                        <p>Wir sind offizieller Partner von Uber und bieten Ihnen die gleiche Qualität und Zuverlässigkeit.</p>
+                        <div class="service-icon">⛐</div>
+                        <h3>Personenbeförderung</h3>
+                        <p>Lizenzierte Fahrten für Uber, Bolt und FreeNow.</p>
                     </div>
                     <div class="service-card">
-                        <div class="service-icon">BOLT</div>
-                        <h3>Bolt Partner</h3>
-                        <p>Als zertifizierter Bolt-Partner garantieren wir schnelle und sichere Fahrten zu fairen Preisen.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">APP</div>
-                        <h3>Online Buchung</h3>
-                        <p>Buchen Sie bequem über unsere Website - rund um die Uhr verfügbar.</p>
-                        <button class="btn btn-primary booking-btn" onclick="showPhoneNumber()">Jetzt anrufen</button>
-                        <div id="phone-display" class="phone-display" style="display: none;">
-                            <p class="phone-number">+49 176 22957732</p>
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V21l3.5-1 3.5 1v-.5L13 19v-5.5l8 2.5z"></path>
+                            </svg>
                         </div>
+                        <h3>Flughafenservice</h3>
+                        <p>Fahrten zu Flughäfen in der Region.</p>
                     </div>
                     <div class="service-card">
-                        <div class="service-icon">24/7</div>
-                        <h3>24/7 Service</h3>
-                        <p>Wir sind 24 Stunden am Tag, 7 Tage die Woche für Sie da - auch nachts und an Feiertagen.</p>
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Chauffeurservice</h3>
+                        <p>Fahrten für Geschäftskunden.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="about">
+        <!-- CTA BLOCK -->
+        <section class="cta-block">
             <div class="container">
-                <div class="about-content">
-                    <div class="about-text">
-                        <h2 class="section-title">Über uns</h2>
-                        <p>Wir sind ein etablierter Fahrdienst mit langjähriger Erfahrung im Personentransport. Als offizielle Partner von Uber und Bolt bieten wir Ihnen höchste Qualitätsstandards und moderne Technologie.</p>
-                        <p>Unser Team aus erfahrenen Fahrern und modernen Fahrzeugen garantiert Ihnen eine sichere, komfortable und pünktliche Fahrt zu Ihrem gewünschten Ziel.</p>
-                        <div class="features">
-                            <div class="feature">
-                                <span class="feature-icon">✓</span>
-                                <span>Lizenzierte Fahrer</span>
-                            </div>
-                            <div class="feature">
-                                <span class="feature-icon">✓</span>
-                                <span>Moderne Fahrzeuge</span>
-                            </div>
-                            <div class="feature">
-                                <span class="feature-icon">✓</span>
-                                <span>Faire Preise</span>
-                            </div>
-                            <div class="feature">
-                                <span class="feature-icon">✓</span>
-                                <span>24/7 Verfügbarkeit</span>
-                            </div>
-                        </div>
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h2 class="cta-title">Jetzt als Fahrer bewerben</h2>
+                        <p class="cta-subtitle">Starte noch heute – schnelles Onboarding, flexible Zeiten</p>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/4917622957732" class="btn btn-cta-primary">
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </span>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="tel:+4917622957732" class="btn btn-cta-secondary">
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </span>
+                            <span>Anrufen</span>
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
+        <div class="section-divider"></div>
+
+        <!-- TESTIMONIAL SECTION -->
+        <section class="testimonial-section">
+            <div class="container">
+                <div class="testimonial-card">
+                    <blockquote class="testimonial-text">
+                        „Ich habe über Dyamidrive innerhalb von zwei Tagen angefangen. Auto top, Touren stabil und die Auszahlung kommt jeden Monat pünktlich. Ich würde sofort wieder hier anfangen."
+                    </blockquote>
+                    <p class="testimonial-author">— Ahmed, Fahrer seit 2023</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- WHY US SECTION -->
+        <section class="why-us-section">
+            <div class="container">
+                <h2 class="section-title">Warum wir?</h2>
+                <p class="section-subtitle">Warum Fahrer gerne mit Dyamidrive arbeiten.</p>
+                <div class="why-us-grid">
+                    <div class="why-us-card">
+                        <div class="why-us-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Lizenzierter Fahrdienst</h3>
+                        <p>Wir arbeiten nach PBefG und erfüllen alle gesetzlichen Vorgaben.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Offizieller Partner</h3>
+                        <p>Fahrten für Uber, Bolt und FreeNow mit stabilen Touren.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Transparente Verträge</h3>
+                        <p>Klare Konditionen, keine versteckten Gebühren oder Überraschungen.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"></path>
+                                <polygon points="12 15 17 21 7 21 12 15"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Auto wird gestellt</h3>
+                        <p>Moderne Fahrzeuge, Wartung und Versicherung übernehmen wir.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3>Pünktliche Auszahlung</h3>
+                        <p>Monatliche Auszahlung, zuverlässig und nachvollziehbar.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Schnelles Onboarding</h3>
+                        <p>In der Regel Start innerhalb von 24–48 Stunden möglich.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- DRIVER SECTION -->
+        <section class="driver-section">
+            <div class="container">
+                <h2 class="section-title">Arbeiten bei uns</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Flexible Arbeitszeiten</h3>
+                        <p>Arbeite wann es dir passt</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⛐</div>
+                        <h3>Auto wird gestellt</h3>
+                        <p>Keine eigenen Investitionen nötig</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">€</div>
+                        <h3>Faire Konditionen</h3>
+                        <p>Transparente Vergütung</p>
+                        <p class="benefit-highlight">Bis zu 3.800 € / Monat</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Schnelle Auszahlung</h3>
+                        <p>Regelmäßige Zahlungen</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3>Schnelles Onboarding</h3>
+                        <p>Starte schnell durch</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Feste Ansprechpartner</h3>
+                        <p>Persönliche Betreuung</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BLOCK -->
+        <section class="cta-block">
+            <div class="container">
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h2 class="cta-title">Jetzt als Fahrer bewerben</h2>
+                        <p class="cta-subtitle">Starte noch heute – schnelles Onboarding, flexible Zeiten</p>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/4917622957732" class="btn btn-cta-primary">
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </span>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="tel:+4917622957732" class="btn btn-cta-secondary">
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </span>
+                            <span>Anrufen</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- COMPANY INFO -->
+        <section class="company-info">
             <div class="container">
                 <h2 class="section-title">Kontakt</h2>
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <h3>Buchen Sie jetzt</h3>
-                        <p>Nutzen Sie unsere Apps oder kontaktieren Sie uns direkt:</p>
-                        <div class="contact-methods">
-                            <div class="contact-method">
-                                <span class="contact-icon">UBER</span>
-                                <div>
-                                    <h4>Uber App</h4>
-                                    <p>Buchen Sie über die Uber App</p>
-                                </div>
-                            </div>
-                            <div class="contact-method">
-                                <span class="contact-icon">BOLT</span>
-                                <div>
-                                    <h4>Bolt App</h4>
-                                    <p>Buchen Sie über die Bolt App</p>
-                                </div>
-                            </div>
-                            <div class="contact-method">
-                                <span class="contact-icon">TEL</span>
-                                <div>
-                                    <h4>Telefon</h4>
-                                    <p>+49 176 22957732</p>
-                                </div>
+                <div class="contact-grid">
+                    <div class="contact-left">
+                        <div class="contact-item">
+                        <strong>Adresse</strong>
+                        <p>Huttropstraße 60<br>45138 Essen</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Bürozeiten</strong>
+                            <p>Montag – Sonntag<br>06:00 – 22:00 Uhr</p>
+                        </div>
+                        <div class="map-placeholder">
+                            <div class="map-frame">
+                                <iframe 
+                                    src="https://www.google.com/maps?q=Huttropstraße+60,+45138+Essen&output=embed"
+                                    width="100%" 
+                                    height="200" 
+                                    style="border:0; border-radius: var(--radius);" 
+                                    allowfullscreen="" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
                             </div>
                         </div>
+                    </div>
+                    <div class="contact-right">
+                        <a href="https://wa.me/4917622957732" class="contact-button contact-whatsapp">
+                            <span class="contact-button-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </span>
+                            <div>
+                        <strong>WhatsApp</strong>
+                                <span>+49 176 22957732</span>
+                    </div>
+                        </a>
+                        <a href="tel:+4917622957732" class="contact-button contact-phone">
+                            <span class="contact-button-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </span>
+                            <div>
+                        <strong>Telefon</strong>
+                                <span>+49 176 22957732</span>
+                            </div>
+                        </a>
+                        <a href="mailto:dyami-drive-gmbh@outlook.de" class="contact-button contact-email">
+                            <span class="contact-button-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </span>
+                            <div>
+                                <strong>E-Mail</strong>
+                                <span>dyami-drive-gmbh@outlook.de</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BLOCK -->
+        <section class="cta-block">
+            <div class="container">
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h2 class="cta-title">Jetzt als Fahrer bewerben</h2>
+                        <p class="cta-subtitle">Starte noch heute – schnelles Onboarding, flexible Zeiten</p>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/4917622957732" class="btn btn-cta-primary">
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </span>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="tel:+4917622957732" class="btn btn-cta-secondary">
+                            <span class="btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </span>
+                            <span>Anrufen</span>
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer will be loaded here -->
-    <div id="footer-placeholder"></div>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="impressum.html" class="footer-link">Impressum</a>
+                <a href="datenschutz.html" class="footer-link">Datenschutz</a>
+            </div>
+            <p class="footer-copyright">&copy; 2024 Dyamidrive GmbH. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
-</html> 
+</html>
